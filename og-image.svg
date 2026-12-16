@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Glyphora Social Card">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Inter:wght@400;600&amp;display=swap');
+      .title { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 88px; fill: #F8FAFC; letter-spacing: -2px; }
+      .tagline { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 32px; fill: #818CF8; letter-spacing: 0.5px; }
+      .meta { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 22px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0A0B10"/>
+  <rect x="24" y="24" width="1152" height="582" rx="20" fill="none" stroke="#242942" stroke-width="2"/>
+
+  <!-- Logo Mark (Exact proportions, scaled 1.6x) -->
+  <g transform="translate(120, 155) scale(1.6)">
+    <circle cx="100" cy="100" r="70" fill="none" stroke="#6366F1" stroke-width="26" stroke-dasharray="330 110"/>
+    <circle cx="149.5" cy="50.5" r="17" fill="#F8FAFC"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="490" y="270" class="title">glyphora</text>
+  <text x="495" y="340" class="tagline">Technology Company</text>
+  <text x="495" y="405" class="meta">Global Technology Company · Growing Division by Division</text>
+</svg>

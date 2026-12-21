@@ -648,7 +648,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = document.getElementById('sender-email')?.value.trim() || '';
       const division = document.getElementById('sender-division')?.value || 'General Inquiry';
       const message = document.getElementById('sender-message')?.value.trim() || '';
-      const recipient = '[YOUR EMAIL]';
+      const recipient = 'glyphora.conact@gmail.com';
       const subject = encodeURIComponent(`Glyphora Inquiry: ${division} (${name})`);
       const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nDivision: ${division}\n\nMessage:\n${message}\n`);
       window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;

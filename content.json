@@ -4,7 +4,7 @@
     "displayName": "Glyphora",
     "slogan": "[YOUR SLOGAN]",
     "domain": "[YOUR DOMAIN]",
-    "contactEmail": "[YOUR EMAIL]",
+    "contactEmail": "glyphora.conact@gmail.com",
     "heroCtaDivisions": "Explore Divisions",
     "heroCtaAbout": "About Glyphora",
     "about": {
@@ -245,7 +245,7 @@
       "label": "Project Brief",
       "heading": "Start a project",
       "desc": "Tell us about your brand. Every inquiry goes directly to our team with direct consultation and no intermediaries.",
-      "email": "[YOUR EMAIL]"
+      "email": "glyphora.conact@gmail.com"
     }
   },
   "dataDivision": {
@@ -328,7 +328,7 @@
     "legalPolicy": "We do not sell copies of paid games, films or music. For paid products, you buy from the official store and we help you install and set it up.",
     "deliveryPreference": "[DELIVERY PREFERENCE]",
     "deliveryTime": "[DELIVERY TIME]",
-    "contactEmail": "[YOUR EMAIL]",
+    "contactEmail": "glyphora.conact@gmail.com",
     "contactWhatsApp": "[YOUR WHATSAPP]",
     "contactPhone": "[YOUR PHONE]",
     "pricingPolicy": "Price on request"

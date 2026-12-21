@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glyphora — Technology Company</title>
+  <meta name="description"
+    content="Glyphora is an independent technology company with a global identity, growing division by division under one unified brand.">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://[YOUR DOMAIN]/">
+  <meta property="og:title" content="Glyphora — Technology Company">
+  <meta property="og:description"
+    content="An independent technology company building division by division under one unified brand.">
+  <meta property="og:image" content="og-image.svg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://[YOUR DOMAIN]/">
+  <meta name="twitter:title" content="Glyphora — Technology Company">
+  <meta name="twitter:description"
+    content="An independent technology company building division by division under one unified brand.">
+  <meta name="twitter:image" content="og-image.svg">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Readex+Pro:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Immediate Theme Initializer to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('glyphora_theme');
+        var theme = savedTheme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Accessibility Skip Navigation -->
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link" aria-label="Glyphora Home">
+        <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img"
+          aria-label="Glyphora Mark">
+          <circle class="logo-ring" cx="100" cy="100" r="70" fill="none" stroke="#6366F1" stroke-width="26"
+            stroke-dasharray="330 110" />
+          <circle class="logo-dot" cx="149.5" cy="50.5" r="17" fill="#F8FAFC" />
+        </svg>
+        <span class="logo-wordmark">glyphora</span>
+      </a>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+        <a href="#divisions" class="nav-link" data-i18n="nav_divisions">Divisions</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="#showcase" class="nav-link" data-i18n="nav_showcase">Showcase</a>
+        <a href="#contact" class="nav-cta">
+          <span data-i18n="nav_contact">Contact</span>
+          <span class="btn-icon" aria-hidden="true">→</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme Toggle Button (Dark & Light) -->
+        <button type="button" class="theme-toggle-btn magnetic-btn" id="theme-toggle"
+          aria-label="Switch between Dark and Light mode" title="Switch between Dark and Light mode">
+          <span class="theme-slider" aria-hidden="true"></span>
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="lang-switch-btn magnetic-btn" id="lang-toggle"
+          aria-label="Switch language between English and Arabic" title="Switch language">
+          <span class="lang-slider" aria-hidden="true"></span>
+          <span class="lang-option lang-en active">EN</span>
+          <span class="lang-option lang-ar">عربي</span>
+        </button>
+
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Toggle navigation menu" data-i18n="nav_menu">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         HERO SECTION — Full animated dark canvas with floating particles
+         ===================================================================== -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <!-- Particle canvas background -->
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Ambient gradient orbs -->
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-3" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-mark-wrapper reveal-on-scroll" id="hero-mark-wrapper">
+            <svg class="hero-logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Glyphora Open Ring Logo">
+              <circle class="hero-ring animated-ring" cx="100" cy="100" r="70" fill="none" stroke="#6366F1"
+                stroke-width="26" stroke-dasharray="330 110" />
+              <circle class="hero-dot" cx="149.5" cy="50.5" r="17" fill="#F8FAFC" />
+            </svg>
+          </div>
+
+          <h1 id="hero-title" class="hero-wordmark reveal-on-scroll">glyphora</h1>
+
+          <!-- Typewriter Animated Slogan -->
+          <div class="hero-slogan-wrap reveal-on-scroll">
+            <p class="hero-slogan" id="typewriter-slogan" data-text-en="Carved with Purpose."
+              data-text-ar="معمولة بغاية وتركيز.">
+              <span class="typewriter-text">Carved with Purpose.</span>
+            </p>
+          </div>
+
+          <!-- Stat counters -->
+          <div class="hero-stats reveal-on-scroll">
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="2">0</span>
+              <span class="hero-stat-label" data-i18n="hero_stat_active">Active Divisions</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="2">0</span>
+              <span class="hero-stat-label" data-i18n="hero_stat_planned">Divisions Planned</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="2026">0</span>
+              <span class="hero-stat-label" data-i18n="hero_stat_founded">Founded</span>
+            </div>
+          </div>
+
+          <div class="hero-actions reveal-on-scroll">
+            <a href="#divisions" class="btn btn-primary magnetic-btn" id="hero-btn-divisions">
+              <span class="btn-text" data-i18n="hero_btn_divisions">Explore Divisions</span>
+              <span class="btn-icon" aria-hidden="true">→</span>
+            </a>
+            <a href="#about" class="btn btn-secondary magnetic-btn" id="hero-btn-about">
+              <span class="btn-text" data-i18n="hero_btn_about">About Glyphora</span>
+              <span class="btn-icon" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating 3D logo card on hero -->
+        <div class="hero-floating-card" aria-hidden="true">
+          <div class="floating-card-inner">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#6366F1" stroke-width="26"
+                stroke-dasharray="330 110" />
+              <circle cx="149.5" cy="50.5" r="17" fill="#F8FAFC" />
+            </svg>
+            <span class="floating-card-label">Glyphora</span>
+            <span class="floating-card-sub">Technology Company</span>
+          </div>
+          <div class="floating-card-glow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-indicator-line"></span>
+        <span class="scroll-indicator-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         VIDEO SHOWCASE SECTION — Explains the website with visual cards
+         ===================================================================== -->
+    <section id="showcase" class="showcase-section" aria-labelledby="showcase-heading">
+      <div class="showcase-bg" aria-hidden="true">
+        <div class="showcase-orb showcase-orb-1"></div>
+        <div class="showcase-orb showcase-orb-2"></div>
+      </div>
+      <div class="container">
+        <div class="showcase-header reveal-on-scroll">
+          <span class="section-label-dark" data-i18n="showcase_label">What We Build</span>
+          <h2 id="showcase-heading" class="section-title-dark" data-i18n="showcase_title">One Brand. Many Divisions.
+          </h2>
+          <p class="showcase-intro" data-i18n="showcase_intro">Each Glyphora division is an independent venture —
+            launched one at a time with full focus, built under one unified global brand.</p>
+        </div>
+
+        <!-- Video/Feature cards row -->
+        <div class="showcase-cards">
+          <!-- Card 1: What is Glyphora -->
+          <div class="showcase-card reveal-on-scroll tilt-card" id="showcase-card-1">
+            <div class="showcase-card-media">
+              <!-- Animated SVG "video" representing the brand -->
+              <div class="showcase-video-placeholder showcase-anim-brand">
+                <svg class="showcase-anim-svg" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img"
+                  aria-label="Brand Identity animated emblem">
+                  <defs>
+                    <radialGradient id="gBrand" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3" />
+                      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="320" height="200" fill="#0A0B10" />
+                  <circle cx="160" cy="100" r="80" fill="url(#gBrand)" />
+                  <!-- Animated ring -->
+                  <circle class="svg-ring-anim" cx="160" cy="100" r="55" fill="none" stroke="#6366F1" stroke-width="20"
+                    stroke-dasharray="260 87" stroke-linecap="round">
+                    <animateTransform attributeName="transform" type="rotate" from="0 160 100" to="360 160 100" dur="8s"
+                      repeatCount="indefinite" />
+                  </circle>
+                  <circle cx="205" cy="55" r="13" fill="#F8FAFC">
+                    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite" />
+                  </circle>
+                  <!-- Floating text lines -->
+                  <rect x="90" y="140" width="140" height="6" rx="3" fill="#6366F1" opacity="0.6">
+                    <animate attributeName="width" values="60;140;60" dur="3s" repeatCount="indefinite" />
+                  </rect>
+                  <rect x="110" y="152" width="100" height="4" rx="2" fill="#F8FAFC" opacity="0.3">
+                    <animate attributeName="width" values="40;100;40" dur="4s" repeatCount="indefinite" />
+                  </rect>
+                </svg>
+              </div>
+            </div>
+            <div class="showcase-card-body">
+              <div class="showcase-card-meta">
+                <span class="showcase-card-tag" data-i18n="sc1_tag">01 — About</span>
+                <span class="showcase-play-badge">
+                  <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <polygon points="5,3 15,9 5,15" fill="currentColor" />
+                  </svg>
+                  <span data-i18n="sc1_badge">Brand Identity</span>
+                </span>
+              </div>
+              <h3 class="showcase-card-title" data-i18n="sc1_title">What is Glyphora?</h3>
+              <p class="showcase-card-desc" data-i18n="sc1_desc">An independent global technology company engineered to
+                scale deliberately — one division at a time, under a single unified brand.</p>
+              <a href="#about" class="showcase-card-link"><span data-i18n="sc1_cta">Learn more</span> <span
+                  class="arrow-flip" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <!-- Card 2: Design Division -->
+          <div class="showcase-card reveal-on-scroll tilt-card" id="showcase-card-2">
+            <div class="showcase-card-media">
+              <div class="showcase-video-placeholder showcase-anim-design">
+                <svg class="showcase-anim-svg" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img"
+                  aria-label="Design Division visual preview">
+                  <defs>
+                    <linearGradient id="gDesign" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.15" />
+                      <stop offset="100%" stop-color="#141726" stop-opacity="0.8" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="320" height="200" fill="#0A0B10" />
+                  <!-- Grid lines -->
+                  <line x1="0" y1="66" x2="320" y2="66" stroke="#242942" stroke-width="0.5" opacity="0.5" />
+                  <line x1="0" y1="132" x2="320" y2="132" stroke="#242942" stroke-width="0.5" opacity="0.5" />
+                  <line x1="106" y1="0" x2="106" y2="200" stroke="#242942" stroke-width="0.5" opacity="0.5" />
+                  <line x1="213" y1="0" x2="213" y2="200" stroke="#242942" stroke-width="0.5" opacity="0.5" />
+                  <!-- Animated design elements -->
+                  <rect x="50" y="40" width="80" height="50" rx="4" fill="#141726" stroke="#6366F1" stroke-width="1.5">
+                    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
+                  </rect>
+                  <rect x="60" y="50" width="40" height="4" rx="2" fill="#6366F1" />
+                  <rect x="60" y="60" width="60" height="3" rx="1.5" fill="#F8FAFC" opacity="0.4" />
+                  <rect x="60" y="68" width="50" height="3" rx="1.5" fill="#F8FAFC" opacity="0.3" />
+                  <!-- Color swatches -->
+                  <circle cx="190" cy="65" r="22" fill="#6366F1">
+                    <animate attributeName="r" values="18;22;18" dur="3s" repeatCount="indefinite" />
+                  </circle>
+                  <circle cx="230" cy="65" r="16" fill="#EC4899" />
+                  <circle cx="262" cy="65" r="12" fill="#0A0B10" stroke="#242942" stroke-width="2" />
+                  <!-- Logo mark preview -->
+                  <circle cx="160" cy="145" r="28" fill="none" stroke="#6366F1" stroke-width="10"
+                    stroke-dasharray="105 40">
+                    <animateTransform attributeName="transform" type="rotate" from="0 160 145" to="360 160 145"
+                      dur="12s" repeatCount="indefinite" />
+                  </circle>
+                  <circle cx="182" cy="124" r="7" fill="#F8FAFC" />
+                </svg>
+              </div>
+            </div>
+            <div class="showcase-card-body">
+              <div class="showcase-card-meta">
+                <span class="showcase-card-tag" data-i18n="sc2_tag">02 — Division</span>
+                <span class="showcase-play-badge">
+                  <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <polygon points="5,3 15,9 5,15" fill="currentColor" />
+                  </svg>
+                  <span data-i18n="sc2_badge">Design Division</span>
+                </span>
+              </div>
+              <h3 class="showcase-card-title" data-i18n="sc2_title">Glyphora Design</h3>
+              <p class="showcase-card-desc" data-i18n="sc2_desc">Logos, brand identities, social graphics, business
+                cards — built with architectural clarity and zero compromise on quality.</p>
+              <a href="design/index.html" class="showcase-card-link" data-transition="design"><span
+                  data-i18n="sc2_cta">Enter Division</span> <span class="arrow-flip" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <!-- Card 3: How we grow -->
+          <div class="showcase-card reveal-on-scroll tilt-card" id="showcase-card-3">
+            <div class="showcase-card-media">
+              <div class="showcase-video-placeholder showcase-anim-growth">
+                <svg class="showcase-anim-svg" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img"
+                  aria-label="Growth Model bar chart">
+                  <rect width="320" height="200" fill="#0A0B10" />
+                  <!-- Baseline -->
+                  <line x1="30" y1="160" x2="290" y2="160" stroke="#242942" stroke-width="1" />
+                  <!-- Growth bars: all 5 bars clearly visible -->
+                  <rect x="40" y="124" width="36" height="36" rx="3" fill="#6366F1" opacity="0.65">
+                    <animate attributeName="height" values="28;40;28" dur="3.2s" repeatCount="indefinite" begin="0s" />
+                    <animate attributeName="y" values="132;120;132" dur="3.2s" repeatCount="indefinite" begin="0s" />
+                  </rect>
+                  <rect x="90" y="100" width="36" height="60" rx="3" fill="#6366F1" opacity="0.78">
+                    <animate attributeName="height" values="52;68;52" dur="3.2s" repeatCount="indefinite"
+                      begin="0.25s" />
+                    <animate attributeName="y" values="108;92;108" dur="3.2s" repeatCount="indefinite" begin="0.25s" />
+                  </rect>
+                  <rect x="140" y="76" width="36" height="84" rx="3" fill="#6366F1" opacity="0.9">
+                    <animate attributeName="height" values="76;94;76" dur="3.2s" repeatCount="indefinite"
+                      begin="0.5s" />
+                    <animate attributeName="y" values="84;66;84" dur="3.2s" repeatCount="indefinite" begin="0.5s" />
+                  </rect>
+                  <rect x="190" y="52" width="36" height="108" rx="3" fill="#818CF8">
+                    <animate attributeName="height" values="98;116;98" dur="3.2s" repeatCount="indefinite"
+                      begin="0.75s" />
+                    <animate attributeName="y" values="62;44;62" dur="3.2s" repeatCount="indefinite" begin="0.75s" />
+                  </rect>
+                  <rect x="240" y="34" width="36" height="126" rx="3" fill="#EC4899">
+                    <animate attributeName="height" values="116;134;116" dur="3.2s" repeatCount="indefinite"
+                      begin="1s" />
+                    <animate attributeName="y" values="44;26;44" dur="3.2s" repeatCount="indefinite" begin="1s" />
+                  </rect>
+                  <!-- Labels -->
+                  <text x="58" y="177" fill="#94A3B8" font-size="10" text-anchor="middle"
+                    font-family="Inter,sans-serif">01</text>
+                  <text x="108" y="177" fill="#94A3B8" font-size="10" text-anchor="middle"
+                    font-family="Inter,sans-serif">02</text>
+                  <text x="158" y="177" fill="#94A3B8" font-size="10" text-anchor="middle"
+                    font-family="Inter,sans-serif">03</text>
+                  <text x="208" y="177" fill="#94A3B8" font-size="10" text-anchor="middle"
+                    font-family="Inter,sans-serif">04</text>
+                  <text x="258" y="177" fill="#94A3B8" font-size="10" text-anchor="middle"
+                    font-family="Inter,sans-serif">05</text>
+                  <text x="160" y="20" fill="#F8FAFC" font-size="11" font-weight="700" text-anchor="middle"
+                    opacity="0.85" font-family="Syne,sans-serif">Steady, Focused Growth</text>
+                </svg>
+              </div>
+            </div>
+            <div class="showcase-card-body">
+              <div class="showcase-card-meta">
+                <span class="showcase-card-tag" data-i18n="sc3_tag">03 — Strategy</span>
+                <span class="showcase-play-badge">
+                  <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <polygon points="5,3 15,9 5,15" fill="currentColor" />
+                  </svg>
+                  <span data-i18n="sc3_badge">Growth Model</span>
+                </span>
+              </div>
+              <h3 class="showcase-card-title" data-i18n="sc3_title">How We Grow</h3>
+              <p class="showcase-card-desc" data-i18n="sc3_desc">No rush. No bloat. Each division is fully focused
+                before the next is launched — building real value instead of scattered promises.</p>
+              <a href="#divisions" class="showcase-card-link"><span data-i18n="sc3_cta">See Divisions</span> <span
+                  class="arrow-flip" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         DIVISIONS SECTION
+         ===================================================================== -->
+    <section id="divisions" class="divisions-section dark-theme" aria-labelledby="divisions-heading">
+      <div class="container">
+        <div class="divisions-header reveal-on-scroll">
+          <span class="section-label" data-i18n="divisions_label">Company Structure</span>
+          <h2 id="divisions-heading" class="section-title" data-i18n="divisions_title">Divisions</h2>
+          <p class="divisions-intro" data-i18n="divisions_intro">
+            Glyphora builds section by section under a single unified brand. Each division is an autonomous venture
+            focused on accessible, high-utility digital products.
+          </p>
+        </div>
+
+        <div class="divisions-grid">
+          <!-- Division 1: Design (Live Active Division) -->
+          <a href="design/index.html" class="division-card division-card-live reveal-on-scroll tilt-card"
+            data-transition="design" id="division-card-design" aria-label="Enter Glyphora Design Division">
+            <div class="card-glow-border" aria-hidden="true"></div>
+            <div class="card-top">
+              <div class="card-badge-row">
+                <span class="card-number">01</span>
+                <span class="card-badge active" data-i18n="card_design_badge">Active Division</span>
+              </div>
+              <div class="division-card-art" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="4" width="40" height="40" rx="10" fill="var(--color-glow-soft)" stroke="var(--color-border)" stroke-width="1.5"/>
+                  <path d="M16 32L20 18L30 14L26 24L16 32Z" stroke="var(--color-primary)" stroke-width="2" stroke-linejoin="round"/>
+                  <circle cx="23" cy="23" r="2" fill="var(--color-secondary)"/>
+                  <path d="M14 34H34" stroke="var(--color-primary-light)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 3"/>
+                </svg>
+              </div>
+              <h3 class="card-title" data-i18n="card_design_title">Design</h3>
+              <p class="card-desc" data-i18n="card_design_desc">
+                Logos, banners, social media graphics, business cards, stationery, and comprehensive brand identity
+                kits.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="division-card-cta">
+                <span data-i18n="card_design_cta">Enter Division</span>
+                <span class="btn-icon" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Division 2: Data & Setup (Live Active Division) -->
+          <a href="data/index.html" class="division-card division-card-live reveal-on-scroll tilt-card"
+            data-transition="data" id="division-card-data" aria-label="Enter Glyphora Data & Setup Division">
+            <div class="card-glow-border" aria-hidden="true"></div>
+            <div class="card-top">
+              <div class="card-badge-row">
+                <span class="card-number">02</span>
+                <span class="card-badge active" data-i18n="card_data_badge">Active Division</span>
+              </div>
+              <div class="division-card-art" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="4" width="40" height="40" rx="10" fill="var(--color-glow-soft)" stroke="var(--color-border)" stroke-width="1.5"/>
+                  <rect x="17" y="18" width="14" height="17" rx="3" stroke="var(--color-primary)" stroke-width="2"/>
+                  <rect x="20" y="12" width="8" height="6" rx="1" stroke="var(--color-primary-light)" stroke-width="1.8"/>
+                  <path d="M21 26L23.5 28.5L28 24" stroke="var(--color-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="card-title" data-i18n="card_data_title">Data &amp; Setup</h3>
+              <p class="card-desc" data-i18n="card_data_desc">
+                Ready-made USB drives with verified legal content and software installation &amp; setup assistance.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="division-card-cta">
+                <span data-i18n="card_data_cta">Enter Division</span>
+                <span class="btn-icon" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Empty Coming Soon Card 3 -->
+          <article class="division-card division-card-empty reveal-on-scroll">
+            <div class="card-top">
+              <div class="card-badge-row">
+                <span class="card-number">03</span>
+                <span class="card-badge upcoming" data-i18n="card_upcoming_badge">Coming Soon</span>
+              </div>
+              <div class="empty-card-body">
+                <span class="empty-card-placeholder" data-i18n="card_upcoming_text">Next division to be announced</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="card-meta-text" data-i18n="card_upcoming_status">In Development</span>
+            </div>
+          </article>
+
+          <!-- Empty Coming Soon Card 3 -->
+          <article class="division-card division-card-empty reveal-on-scroll">
+            <div class="card-top">
+              <div class="card-badge-row">
+                <span class="card-number">04</span>
+                <span class="card-badge upcoming" data-i18n="card_upcoming_badge">Coming Soon</span>
+              </div>
+              <div class="empty-card-body">
+                <span class="empty-card-placeholder" data-i18n="card_upcoming_text">Next division to be announced</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="card-meta-text" data-i18n="card_upcoming_status">In Development</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-intro reveal-on-scroll">
+            <span class="section-label" data-i18n="about_label">Honest Foundations</span>
+            <h2 id="about-heading" class="section-title" data-i18n="about_title">About Glyphora</h2>
+            <p class="about-lead" data-i18n="about_lead">
+              A new technology company with a global identity, engineered to scale deliberately from the ground up.
+            </p>
+            <div class="about-illustration-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190" class="about-illustration-svg" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="aboutGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="var(--color-border)" stroke-width="0.8" opacity="0.55"/>
+                  </pattern>
+                </defs>
+                <rect width="360" height="190" rx="12" fill="var(--color-surface)"/>
+                <rect width="360" height="190" rx="12" fill="url(#aboutGrid)"/>
+                <!-- Glyphora Sun Ring above the Giza horizon -->
+                <circle cx="268" cy="54" r="30" fill="none" stroke="var(--color-border)" stroke-width="1" stroke-dasharray="3 4"/>
+                <circle cx="268" cy="54" r="19" fill="none" stroke="var(--color-primary)" stroke-width="7" stroke-dasharray="90 30"/>
+                <circle cx="282" cy="40" r="5" fill="var(--color-logo-dot)"/>
+                <!-- Stylized Geometric Giza Pyramids -->
+                <polygon points="36,144 106,52 176,144" fill="var(--color-primary)" fill-opacity="0.16" stroke="var(--color-primary)" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="106" y1="52" x2="128" y2="144" stroke="var(--color-primary-light)" stroke-width="1.2" opacity="0.7"/>
+                <polygon points="132,144 192,72 252,144" fill="var(--color-secondary)" fill-opacity="0.16" stroke="var(--color-secondary)" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="192" y1="72" x2="210" y2="144" stroke="var(--color-secondary)" stroke-width="1.2" opacity="0.6"/>
+                <polygon points="222,144 266,94 310,144" fill="var(--color-cyan)" fill-opacity="0.14" stroke="var(--color-cyan)" stroke-width="1.8" stroke-linejoin="round"/>
+                <!-- Stylized Nile Waves -->
+                <path d="M24 158 Q 66 149, 108 158 T 192 158 T 276 158 T 336 158" fill="none" stroke="var(--color-cyan)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M40 169 Q 82 161, 124 169 T 208 169 T 292 169 T 326 169" fill="none" stroke="var(--color-primary-light)" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="about-body">
+            <p class="reveal-on-scroll" data-i18n="about_p1">
+              Glyphora was established with an uncompromising commitment to simplicity and transparency. Without
+              external venture funding or corporate overhead, every division is constructed using lean, accessible tools
+              and focused execution.
+            </p>
+            <p class="reveal-on-scroll" data-i18n="about_p2">
+              Rather than attempting to do everything at once, the company grows section by section. Each venture
+              operates as a focused division under the single Glyphora brand, allowing quality and utility to lead every
+              step.
+            </p>
+            <p class="reveal-on-scroll" data-i18n="about_p3">
+              The name <em>Glyphora</em> is an invented brand name. "Glyph" stems from the ancient Greek root for
+              carving and represents modern digital symbols on screen. The "-ora" suffix gives it an established
+              cadence. We make no false claims about an ancient heritage or imaginary milestones—just real work built in
+              public.
+            </p>
+
+            <div class="about-principles">
+              <div class="principle-item reveal-on-scroll">
+                <svg class="principle-art" viewBox="0 0 64 44" width="60" height="42" fill="none" aria-hidden="true">
+                  <rect x="4" y="24" width="16" height="14" rx="3" stroke="var(--color-primary)" stroke-width="2"/>
+                  <rect x="24" y="14" width="16" height="24" rx="3" stroke="var(--color-primary-light)" stroke-width="2"/>
+                  <rect x="44" y="6" width="16" height="32" rx="3" fill="var(--color-glow-soft)" stroke="var(--color-secondary)" stroke-width="2"/>
+                </svg>
+                <h4 data-i18n="about_p4_h">Section by Section</h4>
+                <p data-i18n="about_p4_t">Growth is measured by real progress, launching focused divisions one at a
+                  time.</p>
+              </div>
+              <div class="principle-item reveal-on-scroll">
+                <svg class="principle-art" viewBox="0 0 64 44" width="60" height="42" fill="none" aria-hidden="true">
+                  <circle cx="16" cy="22" r="9" stroke="var(--color-primary)" stroke-width="2"/>
+                  <circle cx="48" cy="14" r="7" stroke="var(--color-secondary)" stroke-width="2"/>
+                  <circle cx="48" cy="32" r="7" stroke="var(--color-primary-light)" stroke-width="2"/>
+                  <path d="M25 20L41 15M25 24L41 30" stroke="var(--color-border)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <h4 data-i18n="about_p5_h">Free &amp; Lean Stack</h4>
+                <p data-i18n="about_p5_t">Zero unnecessary overhead, no inflated subscriptions, and clear direct
+                  pricing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal-on-scroll">
+            <span class="section-label" data-i18n="contact_label">Get in Touch</span>
+            <h2 id="contact-heading" class="section-title" data-i18n="contact_title">Direct Contact</h2>
+            <p data-i18n="contact_desc">
+              Have a question about our starting divisions, want to collaborate on web design, or want to connect with
+              the founder? Reach out directly.
+            </p>
+
+            <div class="direct-email-box">
+              <div class="direct-email-label" data-i18n="contact_email_label">Official Inquiries Email</div>
+              <a href="mailto:[YOUR EMAIL]" class="direct-email-link">[YOUR EMAIL]</a>
+              <span class="card-placeholder-text" data-i18n="contact_email_note">[OPEN QUESTION: OFFICIAL EMAIL
+                ADDRESS]</span>
+            </div>
+
+            <p class="card-meta-text" data-i18n="contact_meta">
+              All messages are routed straight to the founder. Responses are provided directly without intermediaries.
+            </p>
+
+            <div class="contact-illustration-card" aria-hidden="true">
+              <svg viewBox="0 0 360 150" class="contact-illustration-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="150" rx="12" fill="var(--color-surface)"/>
+                <rect x="1" y="1" width="358" height="148" rx="11" fill="none" stroke="var(--color-border)" stroke-width="1.5"/>
+                <!-- Envelope / Direct Message Sketch -->
+                <rect x="44" y="38" width="124" height="76" rx="8" fill="var(--color-bg)" stroke="var(--color-primary)" stroke-width="2"/>
+                <path d="M46 44L106 82L166 44" fill="none" stroke="var(--color-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Signal arcs -->
+                <path d="M192 60C202 68 202 84 192 92" fill="none" stroke="var(--color-primary-light)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M206 50C222 64 222 88 206 102" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+                <!-- Founder Node with Glyphora ring -->
+                <circle cx="272" cy="76" r="32" fill="var(--color-glow-soft)" stroke="var(--color-border)" stroke-width="1.5"/>
+                <circle cx="272" cy="76" r="18" fill="none" stroke="var(--color-primary)" stroke-width="6" stroke-dasharray="84 28"/>
+                <circle cx="285" cy="63" r="4.5" fill="var(--color-logo-dot)"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-on-scroll">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name" class="form-label" data-i18n="form_name_label">Your Name</label>
+                <input type="text" id="sender-name" name="name" class="form-input" required
+                  placeholder="Enter your full name" data-placeholder-en="Enter your full name"
+                  data-placeholder-ar="اكتب اسمك بالكامل">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email" class="form-label" data-i18n="form_email_label">Your Email</label>
+                <input type="email" id="sender-email" name="email" class="form-input" required
+                  placeholder="name@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-division" class="form-label" data-i18n="form_division_label">Division of
+                  Interest</label>
+                <select id="sender-division" name="division" class="form-select">
+                  <option value="General Inquiry" data-i18n="opt_general">General Inquiry</option>
+                  <option value="Design" data-i18n="opt_design">Design (Active)</option>
+                  <option value="Data & Setup" data-i18n="opt_data">Data &amp; Setup (Active)</option>
+                  <option value="Other / Future Divisions" data-i18n="opt_other">Other / Future Divisions</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message" class="form-label" data-i18n="form_message_label">Message</label>
+                <textarea id="sender-message" name="message" class="form-textarea" required
+                  placeholder="Tell us how we can help..." data-placeholder-en="Tell us how we can help..."
+                  data-placeholder-ar="قولنا نقدر نساعدك إزاي؟"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary magnetic-btn" id="contact-submit-btn">
+                <span class="btn-text" data-i18n="form_btn_submit">Send Message</span>
+                <span class="btn-icon" aria-hidden="true">→</span>
+              </button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand reveal-on-scroll">
+          <div class="footer-logo-row">
+            <svg class="footer-logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Glyphora Logo">
+              <circle class="footer-ring" cx="100" cy="100" r="70" fill="none" stroke="#6366F1" stroke-width="26"
+                stroke-dasharray="330 110" />
+              <circle class="footer-dot" cx="149.5" cy="50.5" r="17" fill="#F8FAFC" />
+            </svg>
+            <span class="footer-wordmark">glyphora</span>
+          </div>
+          <p class="footer-tagline" data-i18n="footer_tagline">
+            An independent global technology company growing division by division.
+          </p>
+        </div>
+
+        <div class="footer-nav-col reveal-on-scroll">
+          <h4 data-i18n="footer_nav_h">Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#divisions" data-i18n="nav_divisions">Divisions</a></li>
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#showcase" data-i18n="nav_showcase">Showcase</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col reveal-on-scroll">
+          <h4 data-i18n="footer_divisions_h">Divisions</h4>
+          <ul class="footer-nav-list">
+            <li><a href="design/index.html" data-transition="design" data-i18n="footer_div_design">Design (Active)</a>
+            </li>
+            <li><a href="data/index.html" data-transition="data" data-i18n="footer_div_data">Data &amp; Setup
+                (Active)</a></li>
+            <li><span class="footer-division-muted" data-i18n="card_upcoming_badge">Coming Soon</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col reveal-on-scroll">
+          <h4 data-i18n="footer_channels_h">Channels</h4>
+          <ul class="footer-nav-list">
+            <li><a href="mailto:[YOUR EMAIL]">Email: [YOUR EMAIL]</a></li>
+            <li><a href="https://[YOUR DOMAIN]">[YOUR DOMAIN]</a></li>
+            <li><a href="[YOUR SOCIAL LINK]">Social: [YOUR SOCIAL LINK]</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div data-i18n="footer_rights">© 2026 Glyphora. All rights reserved.</div>
+        <div class="footer-placeholders-note" data-i18n="footer_notice">
+          Notice: [BRACKETED LABELS] represent open questions awaiting founder confirmation.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Transition Overlay (Crimson Circle Expansion) -->
+  <div class="page-transition-overlay" id="page-transition-overlay" aria-hidden="true"></div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

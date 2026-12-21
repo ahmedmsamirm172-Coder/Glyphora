@@ -1,0 +1,7 @@
+<svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Glyphora App Icon">
+  <rect width="180" height="180" rx="40" fill="#0A0B10"/>
+  <g transform="translate(-10, -10)">
+    <circle cx="100" cy="100" r="70" fill="none" stroke="#6366F1" stroke-width="26" stroke-dasharray="330 110"/>
+    <circle cx="149.5" cy="50.5" r="17" fill="#F8FAFC"/>
+  </g>
+</svg>

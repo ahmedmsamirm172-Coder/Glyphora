@@ -1,0 +1,336 @@
+{
+  "company": {
+    "name": "glyphora",
+    "displayName": "Glyphora",
+    "slogan": "[YOUR SLOGAN]",
+    "domain": "[YOUR DOMAIN]",
+    "contactEmail": "[YOUR EMAIL]",
+    "heroCtaDivisions": "Explore Divisions",
+    "heroCtaAbout": "About Glyphora",
+    "about": {
+      "label": "Honest Foundations",
+      "heading": "About Glyphora",
+      "lead": "A new technology company with a global identity, engineered to scale deliberately from the ground up.",
+      "p1": "Glyphora was established with an uncompromising commitment to simplicity and transparency. Without external venture funding or corporate overhead, every division is constructed using lean, accessible tools and focused execution.",
+      "p2": "Rather than attempting to do everything at once, the company grows section by section. Each venture operates as a focused division under the single Glyphora brand, allowing quality and utility to lead every step.",
+      "p3": "The name Glyphora is an invented brand name. 'Glyph' stems from the ancient Greek root for carving and represents modern digital symbols on screen. The '-ora' suffix gives it an established cadence. We make no false claims about an ancient heritage or imaginary milestones—just real work built in public."
+    }
+  },
+  "divisions": {
+    "label": "Company Structure",
+    "heading": "Divisions",
+    "intro": "Glyphora builds section by section under a single unified brand. Each division is an autonomous venture focused on accessible, high-utility digital products.",
+    "live": [
+      {
+        "id": "design",
+        "number": "01",
+        "name": "Design",
+        "workingName": "Glyphora Design",
+        "badge": "Active Division",
+        "desc": "Logos, banners, social media graphics, business cards, stationery, and comprehensive brand identity kits.",
+        "url": "design/index.html",
+        "cta": "Enter Division"
+      },
+      {
+        "id": "data",
+        "number": "02",
+        "name": "[DIVISION NAME]",
+        "workingName": "Glyphora [DIVISION NAME]",
+        "badge": "Active Division",
+        "desc": "Ready-made USB drives with verified legal content and software installation & setup assistance.",
+        "url": "data/index.html",
+        "cta": "Enter Division"
+      }
+    ],
+    "upcoming": [
+      {
+        "id": "upcoming-2",
+        "number": "03",
+        "badge": "Coming Soon"
+      },
+      {
+        "id": "upcoming-3",
+        "number": "04",
+        "badge": "Coming Soon"
+      }
+    ]
+  },
+  "designDivision": {
+    "name": "Glyphora Design",
+    "divisionTitle": "Design",
+    "nav": [
+      { "label": "Work", "url": "#work" },
+      { "label": "Services", "url": "#services" },
+      { "label": "Process", "url": "#process" },
+      { "label": "Start a project", "url": "start.html", "isCta": true }
+    ],
+    "hero": {
+      "headline": "Your identity, from the first line.",
+      "headlineAr": "هويتك، من أول خط.",
+      "oneLine": "Logos, banners and complete brand identities, designed to be seen clearly on any screen, anywhere.",
+      "oneLineAr": "شعارات وبنرات وهويات متكاملة، مصمَّمة لتُرى بوضوح على أي شاشة وفي أي مكان.",
+      "cta": "Start your project",
+      "ctaAr": "ابدأ مشروعك",
+      "heroAlternatives": {
+        "ar": [
+          "نبدأ من الصفر. وننتهي بعلامة تُعرَف.",
+          "كل علامة تبدأ بخط واحد."
+        ],
+        "en": [
+          "We start from zero. We end with a mark people know.",
+          "Every brand starts with one line."
+        ]
+      }
+    },
+    "services": [
+      {
+        "id": "logos",
+        "title": "Logos",
+        "description": "Distinct, timeless brand marks engineered with mathematical balance, flat geometry, and clarity at any scale."
+      },
+      {
+        "id": "banners",
+        "title": "Banners",
+        "description": "High-impact digital and physical banners crafted for marketing campaigns, websites, and outdoor displays."
+      },
+      {
+        "id": "social",
+        "title": "Social media graphics",
+        "description": "Cohesive avatar kits, feed templates, and header visuals designed to make your profiles instantly recognizable."
+      },
+      {
+        "id": "stationery",
+        "title": "Business cards and stationery",
+        "description": "Tactile business cards, letterheads, and corporate collateral with precision typography and print-ready specs."
+      },
+      {
+        "id": "brand-kits",
+        "title": "Full brand kits",
+        "description": "The complete identity package: logo rules, color systems, typography pairings, social assets, and stationery guidelines."
+      }
+    ],
+    "different": {
+      "label": "Why Glyphora Design",
+      "heading": "What makes us different",
+      "note": "[CONFIRM with owner]",
+      "points": [
+        {
+          "number": "01",
+          "title": "A full identity kit, not just a logo [CONFIRM]",
+          "text": "Every project can come with the same caliber of kit Glyphora uses: logo rules, exact color systems, typography pairings, social graphics, and stationery. The Glyphora kit is our living proof."
+        },
+        {
+          "number": "02",
+          "title": "A process you can see [CONFIRM]",
+          "text": "You watch an idea transform into an identity step by step. From initial pencil construction lines to finished geometry, our process is transparent and visual."
+        },
+        {
+          "number": "03",
+          "title": "Built for everywhere, not one place [CONFIRM]",
+          "text": "Identities engineered to look at home on any screen, platform, or physical medium in the world, unburdened by fleeting trends or regional boundaries."
+        }
+      ]
+    },
+    "process": {
+      "label": "How we work",
+      "heading": "Process",
+      "steps": [
+        { "id": "brief", "name": "Brief", "desc": "Understanding your purpose, constraints, and aesthetic goals." },
+        { "id": "sketch", "name": "Sketch", "desc": "Drafting geometric construction lines and exploring conceptual forms." },
+        { "id": "refine", "name": "Refine", "desc": "Perfecting proportions, stroke weights, color harmony, and contrast." },
+        { "id": "deliver", "name": "Deliver", "desc": "Packaging clean production-ready SVGs, asset sheets, and guidelines." }
+      ]
+    },
+    "portfolio": [
+      {
+        "id": "glyphora-identity",
+        "title": "Glyphora brand identity",
+        "titleAr": "هوية علامة غليفورا",
+        "category": "Brand kits",
+        "year": "2026",
+        "kind": "our own work",
+        "isReal": true,
+        "description": "The complete open-ring mark, flat Crimson & Parchment color system, Syne typography, division lockups, and stationery.",
+        "descriptionAr": "العلامة الدائرية المفتوحة، نظام ألوان القرمزي والورق، خطوط سايني، وتشكيلات الأقسام والمطبوعات.",
+        "thumbnail": "../assets/portfolio/glyphora-brand/preview.svg",
+        "images": [
+          "../assets/portfolio/glyphora-brand/preview.svg",
+          "../assets/portfolio/glyphora-brand/mark-construction.svg",
+          "../assets/portfolio/glyphora-brand/palette-spec.svg",
+          "../assets/portfolio/glyphora-brand/typography-spec.svg",
+          "../assets/portfolio/glyphora-brand/stationery-card.svg",
+          "../assets/portfolio/glyphora-brand/lockups-showcase.svg"
+        ]
+      },
+      {
+        "id": "grill-house",
+        "title": "Grill House Restaurant",
+        "titleAr": "شعار مطعم غريل هاوس",
+        "category": "Logos",
+        "year": "2026",
+        "kind": "concept",
+        "isReal": false,
+        "description": "Custom bold handcrafted lettering and flame icon for a premium grill restaurant.",
+        "descriptionAr": "تصميم حروف حرة مخصصة وشعلة بصرية لمطعم مشويات راقٍ.",
+        "thumbnail": "../assets/portfolio/grill-house.png",
+        "images": ["../assets/portfolio/grill-house.png"]
+      },
+      {
+        "id": "studio-daniel",
+        "title": "studio Daniel Gallego",
+        "titleAr": "هوية استوديو دانييل غاليغو",
+        "category": "Logos",
+        "year": "2026",
+        "kind": "concept",
+        "isReal": false,
+        "description": "Expressive typographic identity blending bold grotesque letterforms with energetic continuous line art.",
+        "descriptionAr": "هوية بصرية معبرة تدمج بين الحروف الهندسية الصريحة وخطوط الرسم التعبيري الحر.",
+        "thumbnail": "../assets/portfolio/studio-daniel.png",
+        "images": ["../assets/portfolio/studio-daniel.png"]
+      },
+      {
+        "id": "ligeria-clothing",
+        "title": "Ligeria Clothing New York",
+        "titleAr": "علامة ليجيريا للملابس",
+        "category": "Logos",
+        "year": "2026",
+        "kind": "concept",
+        "isReal": false,
+        "description": "Urban streetwear brand identity featuring distressed glitch typography and high-voltage neon accents.",
+        "descriptionAr": "هوية أزياء حضرية جريئة بطباعة رقمية مشوشة ولمسات نيون حيوية.",
+        "thumbnail": "../assets/portfolio/ligeria-clothing.png",
+        "images": ["../assets/portfolio/ligeria-clothing.png"]
+      },
+      {
+        "id": "fauget-cafe",
+        "title": "Fauget Cafe Editorial Menu",
+        "titleAr": "قائمة مقهى فوجيت الهادئة",
+        "category": "Stationery",
+        "year": "2026",
+        "kind": "concept",
+        "isReal": false,
+        "description": "Atmospheric, dark-toned editorial cafe menu with cinematic lighting and refined layout.",
+        "descriptionAr": "تصميم قائمة قهوة بصرية هادئة بإضاءة سينمائية وتنسيق طباعي متزن.",
+        "thumbnail": "../assets/portfolio/fauget-cafe.jpg",
+        "images": ["../assets/portfolio/fauget-cafe.jpg"]
+      },
+      {
+        "id": "coffee-menu",
+        "title": "Artisan Coffee Promotional Board",
+        "titleAr": "لوحة ترويجية لمقهى متخصص",
+        "category": "Banners",
+        "year": "2026",
+        "kind": "concept",
+        "isReal": false,
+        "description": "Warm, tactile promotional graphic designed for specialty coffee shops and social media campaigns.",
+        "descriptionAr": "تصميم بصري دافئ بأسلوب ملائم للمقاهي وحملات وسائل التواصل.",
+        "thumbnail": "../assets/portfolio/coffee-menu.jpg",
+        "images": ["../assets/portfolio/coffee-menu.jpg"]
+      },
+      {
+        "id": "placeholder-slot",
+        "title": "Your project could be here",
+        "titleAr": "مشروعك القادم هنا",
+        "category": "Social media",
+        "year": "2026",
+        "kind": "available",
+        "isReal": false,
+        "description": "Reserved for our next commissioned client project. Start a brief with us today.",
+        "descriptionAr": "مساحة مخصصة لمشروع عميلنا القادم. تواصل معنا لبدء تصميم هويتك اليوم.",
+        "thumbnail": "../assets/portfolio/placeholder-card.svg",
+        "images": ["../assets/portfolio/placeholder-card.svg"]
+      }
+    ],
+    "contact": {
+      "label": "Project Brief",
+      "heading": "Start a project",
+      "desc": "Tell us about your brand. Every inquiry goes directly to our team with direct consultation and no intermediaries.",
+      "email": "[YOUR EMAIL]"
+    }
+  },
+  "dataDivision": {
+    "workingName": "Glyphora [DIVISION NAME]",
+    "divisionTitle": "[DIVISION NAME]",
+    "nav": [
+      { "label": "Services", "url": "#services" },
+      { "label": "Catalogue", "url": "catalogue.html" },
+      { "label": "How it works", "url": "how-it-works.html" },
+      { "label": "FAQ", "url": "faq.html" },
+      { "label": "Make a request", "url": "request.html", "isCta": true }
+    ],
+    "hero": {
+      "headline": "[HEADLINE]",
+      "oneLine": "[ONE LINE]",
+      "cta": "Make a request"
+    },
+    "services": [
+      {
+        "id": "flash-drive",
+        "number": "01",
+        "title": "Ready-made flash drive with legal content",
+        "titleAr": "وسائط تخزين فلاش USB مجهزة بمحتوى قانوني",
+        "description": "Curated packs of open-source software, offline knowledge libraries (Kiwix Wikipedia), Creative Commons media, and free games.",
+        "descriptionAr": "حزم منتقاة من البرمجيات مفتوحة المصدر، وموسوعات المعرفة بدون إنترنت، والوسائط الإبداعية الحرة، والألعاب المجانية الرسمية.",
+        "active": true
+      },
+      {
+        "id": "install-setup",
+        "number": "02",
+        "title": "Install and setup",
+        "titleAr": "تثبيت وإعداد البرمجيات",
+        "description": "The customer buys the game or program from their own account. The owner downloads, installs, and configures it for them.",
+        "descriptionAr": "يشتري العميل اللعبة أو البرنامج من حسابه الرسمي الخاص؛ ونقوم بتنزيله وتثبيته وضبط إعداداته بالكامل.",
+        "notice": "You buy the product from the official store with your own account; we help you install it.",
+        "noticeAr": "أنت تشتري المنتج من المتجر الرسمي بحسابك الخاص؛ ونحن نساعدك في تثبيته.",
+        "active": true
+      },
+      {
+        "id": "windows-setup",
+        "number": "03",
+        "title": "Windows and software installation",
+        "titleAr": "تثبيت نظام ويندوز والبرامج الأساسية",
+        "description": "Clean operating system installation, official verified hardware drivers, and essential open-source software setup.",
+        "descriptionAr": "تثبيت نظيف لنظام التشغيل، مع التعريفات الرسمية المعتمدة، وحزمة البرمجيات المكتبية والأدوات الأساسية.",
+        "active": false
+      },
+      {
+        "id": "file-transfer",
+        "number": "04",
+        "title": "Transfer of customer's own files",
+        "titleAr": "نقل ونسخ ملفات العميل الخاصة",
+        "description": "Secure local backups and transferring photos, documents, and files seamlessly from one device to another.",
+        "descriptionAr": "نسخ احتياطي محلي آمن ونقل سلس للصور والمستندات والملفات من جهاز إلى آخر بدون وسائط سحابية خارجية.",
+        "active": false
+      }
+    ],
+    "promise": {
+      "label": "Our Standards",
+      "heading": "Our promise",
+      "note": "[CONFIRM with owner]",
+      "points": [
+        {
+          "number": "01",
+          "title": "Legal content only [CONFIRM]",
+          "text": "Every file, pack, and utility distributed is strictly free, open-source, or legally licensed for distribution. We never sell or supply pirated goods."
+        },
+        {
+          "number": "02",
+          "title": "Clear license for every item [CONFIRM]",
+          "text": "Every item in our catalogue discloses its exact license (GPL, MIT, CC BY, Public Domain) and direct link to official upstream project sources."
+        },
+        {
+          "number": "03",
+          "title": "You know what you get before you pay [CONFIRM]",
+          "text": "Full itemized content list, exact version specifications, and clear service boundaries agreed upon in writing before any payment."
+        }
+      ]
+    },
+    "legalPolicy": "We do not sell copies of paid games, films or music. For paid products, you buy from the official store and we help you install and set it up.",
+    "deliveryPreference": "[DELIVERY PREFERENCE]",
+    "deliveryTime": "[DELIVERY TIME]",
+    "contactEmail": "[YOUR EMAIL]",
+    "contactWhatsApp": "[YOUR WHATSAPP]",
+    "contactPhone": "[YOUR PHONE]",
+    "pricingPolicy": "Price on request"
+  }
+}
